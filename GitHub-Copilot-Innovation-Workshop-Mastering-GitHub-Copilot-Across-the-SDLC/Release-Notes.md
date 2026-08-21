@@ -1,0 +1,624 @@
+# GitHub Copilot Innovation Workshop - Mastering GitHub Copilot Across the SDLC
+
+Welcome to the **GitHub Copilot Innovation Workshop - Mastering GitHub Copilot Across the SDLC** Readme.md. In this page, we will document the changes made during the last testing cycle, including updates related to the infrastructure, content, screenshots, and other relevant changes for the lab.
+
+## Overview
+
+This Page contains detailed notes about the latest updates and modifications made after each testing cycle. It includes:
+
+- Testing dates
+- Descriptions of changes to lab infrastructure
+- Updates to content or documentation
+- Changes to screenshots and visuals used in the lab
+
+`For any further details or inquiries, feel free to reach out to the CloudLabs support team. Email Support: cloudlabs-support@spektrasystems.com`
+
+# Release Notes
+
+<details>
+  <summary>2026-08-06</summary>
+
+## Release Date: 2026-08-06
+
+### Summary of Changes
+
+Updated Lab 1 and Lab 5 with screenshot replacements and content additions to improve authentication guidance and agent task troubleshooting.
+
+### Infrastructure Changes
+
+N/A
+
+### Content Changes
+
+- Exercise 1 — Getting Started
+  
+  - Step: Login / "Start using Copilot" pop-up  
+    - Change: Screenshot replaced 
+  - Step: Post-login confirmation / GitHub homepage  
+    - Change: Screenshot replaced
+
+- Exercise 5 — Agentic Coding
+  
+  - Step: Authenticate / sign in for Copilot & create issues  
+    - Change: Added CLI auth instruction and screenshot: gh auth login (content addition + new screenshot)  
+  - Step: Agent Panel walkthrough (select repo / start task / active tasks)  
+    - Change: Replaced multiple Agent Panel screenshots  
+  - Step: Task runtime/troubleshooting guidance  
+    - Change: Added notes about waiting for task completion and retrying steps if internal server error occurs (content addition)
+
+### Screenshot Updates
+
+- Replaced and added screenshots as listed above to align with current UI and CLI guidance.
+
+### Testing Notes
+
+- **Testing Date:** 2026-08-06
+  
+- **Testing Scope:** Verified screenshot rendering and placement; validated CLI authentication instruction (gh auth login) flow and added screenshot; exercised Agent Panel flows (select repo, start task, monitor active tasks) and confirmed troubleshooting guidance for task runtime (including retries on internal server error).
+
+---  
+</details>
+
+<details>
+  <summary>2026-07-28</summary>
+
+## Release Date: 2026-07-28
+
+### Summary of Changes
+
+Updated the GitHub Copilot workshop to reflect the latest GitHub Copilot and VS Code experience, streamline learner guidance, and modernize workflows throughout Exercises 1–7.
+
+### Infrastructure Changes
+
+N/A
+
+### Content Updates
+
+- **Exercise 1**
+  - Updated the VS Code Workspace Trust workflow to the latest **Manage → Trust → Close** experience.
+
+- **Exercise 2**
+  - Added new task demonstrating **Folder**, **File**, and **Selected Code** context in GitHub Copilot Chat.
+  - Added sample prompts and expected outputs for folder, file, and code selection analysis.
+
+- **Exercise 3**
+  - Added an Ask Mode exercise to discover project-specific test execution and code coverage commands before running tests.
+  - Added screenshots for running tests and generating code coverage.
+  - Clarified where learners should insert newly generated unit tests.
+  - Added troubleshooting prompts for resolving unit test failures using GitHub Copilot.
+  - Added explanations of **Default Approvals**, **Allow All (Bypass Approvals)**, and **Autopilot (Preview)** approval modes.
+  - Added an Agent Mode workflow to automatically implement code review recommendations and validate the changes.
+
+- **Exercise 4**
+  - Introduced **Plan Mode** before Agent Mode for an implementation plan.
+  - Added a planning prompt to generate an implementation strategy before code generation.
+  - Updated Agent Mode workflow to implement the approved plan using **Autopilot (Preview)**.
+  - Added a final Commit and Push workflow to synchronize all changes to GitHub before proceeding to Coding Agent.
+  - Updated reflection questions and wrap-up to distinguish Plan Mode from Agent Mode.
+
+- **Exercise 5**
+  - Added steps to synchronize the local repository after merging the Coding Agent pull request.
+  - Added steps to run the application locally and verify the new **Contact Us** page.
+  - Added an optional workflow demonstrating how to create and assign GitHub Issues directly from GitHub Copilot Chat in Visual Studio Code.
+  - Removed the outdated GitHub Pull Request extension workflow and replaced it with the latest GitHub Copilot Chat Coding Agent experience.
+
+- **Exercise 6**
+  - Renamed the optional section to **Explore Additional MCP Servers**.
+
+- **Exercise 7**
+  - Updated feature planning to use **Plan Mode** with a concrete feature planning prompt for implementing a **Favorite Products** feature.
+  - Updated Prompt File YAML example to use `mode: 'agent'`.
+  - Updated generated instruction and prompt file guidance to align with the latest GitHub Copilot behavior.
+  - Replaced the Planning Agent scenario with a **Security Reviewer** custom agent workflow.
+  - Updated the `/create-agent` prompt, walkthrough, example custom agent, validation steps, exercise wrap-up, and key takeaways to align with the Security Reviewer scenario.
+
+
+### Screenshot Updates
+
+- Refreshed screenshots throughout Exercises 1–7 to reflect:
+  - Latest GitHub Copilot Chat interface.
+  - Updated Plan Mode, Agent Mode, and Autopilot workflows.
+  - Current Prompt Files, Custom Instructions, and Custom Agents experience.
+  - Updated Coding Agent, MCP Server, and GitHub workflow.
+  - Latest Workspace Trust and Visual Studio Code UI.
+
+### Testing Notes
+
+- **Testing Date:** 2026-07-28
+
+### Testing Scope
+
+- Validated the updated learner flow across Exercises 1–7.
+- Confirmed Plan Mode, Agent Mode, Coding Agent, MCP, Prompt Files, and Custom Agents workflows align with the current GitHub Copilot experience.
+- Verified updated screenshots match the latest Visual Studio Code and GitHub UI.
+- Reviewed the lab guide for consistency, formatting, instructional flow, and learner experience.
+
+</details>
+
+
+<details>
+  <summary>2026-07-16</summary>
+
+## Release Date: 2026-07-16
+
+### Summary of Changes
+
+Updated the lab guide to align with the latest GitHub organization changes, refreshed screenshots to reflect the current GitHub UI, and refined instructions for improved learner clarity and workflow.
+
+### Infrastructure Changes
+
+N/A
+
+### Content Updates
+
+- Updated all references from the previous GitHub organization owner (**CloudLabs-Enterprises**) to **CL-Labs-04**.
+- **Exercise 1**
+  - Updated screenshots and instructions to use the new GitHub organization owner (**CL-Labs-04**).
+  - Added a note instructing learners to close the pop-up dialog before proceeding.
+- **Exercise 3**
+  - **Task 1:** Refined Step 4 by adding the command to stop the test.
+  - **Task 3:** Updated instructions and replaced the screenshot to reflect **Agent mode** instead of **Ask mode**.
+  - Added a step instructing learners to **Allow** when prompted for Agent permissions.
+  - **Task 4:** Added instructions to switch back to **Ask mode**.
+- **Exercise 5**
+  - Updated multiple screenshots to display the new GitHub organization owner (**CL-Labs-04**).
+  - **Task 2 (Combining the powers of GHAS and GitHub Copilot):**
+    - Updated instructions to match the latest option selection flow.
+    - Replaced screenshots to reflect the current GitHub UI.
+- **Exercises 6 & 7**
+  - Refined few instructions to improve clarity and readability.
+
+### Screenshot Updates
+
+- Refreshed screenshots throughout the lab guide to:
+  - Replace the previous GitHub organization owner with **CL-Labs-04**.
+  - Reflect the latest GitHub Copilot and GitHub Advanced Security UI.
+  - Show the correct Agent mode workflow and updated option selection screens.
+
+### Testing Notes
+
+- **Testing Date:** 2026-07-16
+
+### Testing Scope
+
+- Verified the updated instructions align with the current GitHub UI.
+- Validated the revised workflow for Agent mode and Ask mode transitions.
+- Confirmed screenshots accurately match the latest lab experience.
+- Reviewed the lab guide for consistency, formatting, and instructional clarity.
+
+</details>
+
+<details>
+  <summary>2026-06-30</summary>
+
+## Release Date: 2026-06-30
+
+### Summary of Changes
+
+Performed full lab verification following the VS Code UI updates, validating the revised instructions, workflow continuity, and overall user experience.
+
+### Infrastructure Changes
+
+N/A
+
+### Content Updates
+
+- Added and refined lab instructions to improve the overall learning experience.
+- Updated guidance for GitHub Copilot model selection and agent workflows.
+- Included additional notes to streamline setup and usage of custom agents.
+  
+### Screenshot Updates
+
+- Refreshed screenshots across multiple labs to reflect the latest UI changes.
+- Added new visuals for setup, configuration, GitHub settings, agent workflows, and custom agent experiences to improve clarity andalign with the current product interface.
+ 
+
+### Testing Notes
+
+- **Testing Date**: 2026-06-30
+
+### Testing Scope 
+
+* Validated the complete lab workflow after recent updates, confirming the accuracy of instructions and expected outcomes.
+* Refreshed documentation and screenshots to align with the latest UI changes and improve overall content quality.
+
+</details>
+
+<details>
+  <summary>2026-06-15</summary>
+
+## Release Date: 2026-06-15
+
+### Summary of Changes
+
+Performed full lab verification following the VS Code UI updates, validating the revised instructions, workflow continuity, and overall user experience.
+
+### Infrastructure Changes
+
+N/A
+
+### Content Changes
+
+* Updated the **Getting Started** page, including the **Creating Your Repository** section.
+* **Getting Started > Setting Up IDE > Step 13** – Updated the instructions to align with the latest UI changes.
+* **Lab 2, Exercise 2, Step 4** – Updated the steps to reflect the latest UI changes.
+* **Lab 3, Exercise 3, Step 1** – Updated the step based on recent UI updates.
+* **Lab 4, Exercise 4, Step 2** – Updated the step to align with the latest UI changes.
+* **Lab 5, Exercise 5 (Instructions)** – Updated the content to reflect the current UI experience.
+* **Lab 5, Exercise 5, Step 7** – Updated the step based on UI changes.
+* **Lab 6, Exercise 6, Step 2 (Instructions)** – Updated the content to align with the latest UI changes.
+* **Lab 7, Exercise 7, Step 1 (Instructions)** – Updated the content based on recent UI updates.
+* **Lab 7, Exercise 7 > Custom Agents > Step 7** – Added a note to provide additional guidance for users.
+
+### Screenshot Updates
+
+* Updated the **Getting Started > Creating Your Repository** screenshot in **Step 4** to reflect the latest UI.
+* **Getting Started > Setting Up IDE > Steps 6 and 13** – Updated screenshots to align with the latest UI changes.
+* **Lab 2, Exercise 2, Step 4** – Updated the screenshot based on the latest UI updates.
+* **Lab 3, Exercise 3, Step 1** – Updated the screenshot to reflect recent UI changes.
+* **Lab 4, Exercise 4, Step 2** – Updated the screenshot to align with the latest UI experience.
+* **Lab 5, Exercise 5, Step 1 and Instructions** – Updated screenshots to reflect the current UI.
+* **Lab 6, Exercise 6, Steps 2 and 7** – Updated screenshots based on recent UI changes.
+* **Lab 7, Exercise 7, Steps 1 and 3, and Instructions** – Updated screenshots to align with the latest UI updates.
+* **Lab 7, Exercise 7 > Custom Agents > Step 7** – Updated the screenshot to reflect the latest UI changes.
+
+### Testing Notes
+
+- **Testing Date**: 2026-06-15
+
+### Testing Scope 
+
+* Validated the complete lab workflow after recent updates, confirming the accuracy of instructions and expected outcomes.
+* Refreshed documentation and screenshots to align with the latest UI changes and improve overall content quality.
+
+</details>
+
+<details>
+  <summary>2026-06-03</summary>
+
+## Release Date: 2026-06-03
+
+### Summary of Changes
+
+Performed end-to-end functioning of the lab after incorporating updates required for the latest VS Code UI changes and revised instruction flow.
+
+### Infrastructure Changes
+
+N/A
+
+### Content Changes
+
+- In Exercise 1 - Getting Started page - Updated the main VS Code page to reflect the new UI, where the copilot sign in prompt now appeaars before accessing AI features instead of after
+
+### Screenshot Updates
+
+- In Exercise 2 - UI Update while choosing the copilot chat model.
+
+### Testing Notes
+
+- **Testing Date**: 2026-06-03
+
+### Testing Scope 
+
+* Conducted comprehensive validation of the lab environment against the latest platform UI and workflows, ensuring all steps and expected behaviors functioned correctly.
+* Reviewed and refined the lab documentation for accuracy and consistency, including updating outdated screenshots and aligning content with the current user experience.
+
+</details>
+
+<details>
+  <summary>2026-05-19</summary>
+
+## Release Date: 2026-05-19
+
+### Summary of Changes
+
+Performed end-to-end validation of the lab after incorporating updates required for the latest VS Code UI changes and revised instruction flow.
+
+### Infrastructure Changes
+
+N/A
+
+### Content Changes
+
+- E1 - Getting Started page - Corrected a typographical error.
+- In Exercises 2, 3, 4, 5, 6 - Resolved the rendering issue.
+- In E7, S3 - Added the missing word to align with the lab guide.
+- E7, Instructions section - Added step numbering to align with the lab guide.
+
+### Screenshot Updates
+
+- In E7, Instructions section - Updated the screenshot to match the latest UI.
+
+### Testing Notes
+
+- **Testing Date**: 2026-05-19
+
+### Testing Scope 
+
+* Conducted comprehensive validation of the lab environment against the latest platform UI and workflows, ensuring all steps and expected behaviors functioned correctly.
+* Reviewed and refined the lab documentation for accuracy and consistency, including updating outdated screenshots and aligning content with the current user experience.
+
+</details>
+
+
+<details>
+  <summary>2026-04-23</summary>
+
+## Release Date: 2026-04-23
+
+### Summary of Changes
+
+Tested the lab E2E by updating the lab instructions with new VS Code UI releases.
+
+### Infrastructure Changes
+
+N/A
+
+### Content Changes
+
+- Updated the lab instructions to reflect the VS Code UI release.
+
+### Screenshot Updates
+
+- Updated the screenshots for the lab instructions to reflect the VS Code UI release.
+
+### Testing Notes
+
+- **Testing Date**: 2026-04-23
+
+### Testing Scope 
+
+- Performed complete end-to-end lab testing. Verified all instructions, interactions, and user flows with the latest UI. 
+- Verified the lab guide content and screenshots where necessary to ensure full compatibility with current platform behavior.
+
+</details>
+
+<details>
+  <summary>2026-04-16</summary>
+
+## Release Date: 2026-04-16
+
+### Summary of Changes
+
+Tested the lab E2E there are no changes, verified the flow of lab it is working with out any issues.
+
+### Infrastructure Changes
+
+N/A
+
+### Content Changes
+
+NA
+
+### Screenshot Updates
+
+- **Minor updates**: NA, screenshots are intact.
+
+### Testing Notes
+
+- **Testing Date**: 2026-04-16  
+
+### Testing Scope 
+
+- Performed complete end-to-end lab testing. Verified all instructions, interactions, and user flows with the latest UI. 
+- Verified the lab guide content and screenshots where necessary to ensure full compatibility with current platform behavior.
+
+</details>
+
+<details>
+  <summary>2026-03-28</summary>
+
+## Release Date: 2026-03-28
+
+### Summary of Changes
+
+Minor updates were implemented across the guide, including clearer and more accurate UI screenshots. Several instructions were refined to improve clarity, align with the latest interface changes, and enhance the overall user experience for learners. Step-level guidance has been improved in multiple tasks to reduce ambiguity and ensure smoother navigation during the lab.
+
+### Infrastructure Changes
+
+N/A
+
+### Content Changes
+
+* **Lab 1 – Managing roles and governance via enterprise teams:** Corrected spelling from “governence” to “governance.”
+* **Lab 1 – Creating your Repository – Instruction 3:** Repositioned “Create repository (5)” to the correct place.
+* **Lab 1 – Creating your Repository – Instruction 4:** Added a step to copy the repository URL after creation and updated the screenshot.
+* **Lab 1 – Setting up IDE – Instruction 4:** Clarified that the URL can be copied either from the browser or from the saved Notepad.
+* **Lab 1 – Setting up IDE – Instruction 12:** Corrected spelling from “propmted” to “prompted.”
+* **Lab 2 – Experimenting with Different Models:** Corrected the model name to “Sonnet.”
+* **Lab 6 – Step 1 – Instruction 1:** Corrected spelling from “corener” to “corner.”
+* **Lab 6 – Step 1 – Instruction 3:** Updated the description to better match the UI.
+* **Lab 6 – Step 1 – Instruction 4:** Added an additional UI screenshot for clarity.
+* **Lab 6 – Step 1 – GitHub MCP Server Setup – Instruction 1:** Added the MCP Registry link for easy copy-paste access.
+* **Lab 7 – Step 2 – Instruction 2:** Corrected spelling from “instrutcions” to “instructions.”
+* **Lab 7 – Step 3 – Instructions 1 & 2:** Reordered prompts to improve clarity and reduce errors.
+* **Lab 7 – Custom Agents – Instruction 3:** Updated the UI screenshot to match the latest interface.
+
+### Screenshot Updates
+
+- **Minor updates**: A few screenshots were refreshed to reflect the latest UI changes. Corresponding instruction text was reviewed and adjusted to match the updated visuals, ensuring consistency between steps and images.
+
+### Testing Notes
+
+- **Testing Date**: 2026-03-28  
+  Testing activities were carried out on the same date to validate the content, screenshots, and feature behavior.
+
+### Testing Scope 
+
+- Performed complete end-to-end lab testing. Verified all instructions, interactions, and user flows with the latest UI. 
+- Updated the lab guide content and screenshots where necessary to ensure full compatibility with current platform behavior.
+
+</details>
+
+<details>
+  <summary>2026-03-06</summary>
+
+## Release Date: 2026-03-06
+
+### Summary of Changes
+
+Updated the screenshots to reflect the new GitHub Copilot Chat UI.
+
+### Infrastructure Changes
+
+NA
+
+### Content Changes
+
+Updated the recent UI changes in Lab 07 along with new screenshots reflecting the changes.
+
+### Screenshot Updates
+
+- **Minor updates**: 
+
+    - **Updated Screenshots**: Along with Lab 07 updated the screenshots wherever necessary from Getting Started page to Lab 06 so that it look more clearer in the lab guide.
+
+### Testing Notes
+
+- **Testing Date**: 2026-03-03
+
+### Testing Scope 
+
+- Performed end to end lab testing. Updated the lab guide for better clarity.
+
+---
+</details>
+<details>
+  <summary>2026-02-13</summary>
+
+## Release Date: 2026-02-13
+
+### Summary of Changes
+
+Updated the screenshots to reflect the new GitHub Copilot Chat UI. Also updated the custom script to install the latest version of VS Code.
+
+### Infrastructure Changes
+
+ Updated the custom script to install the latest version of VS Code, as the previously installed version had a compatibility issue with the GitHub Copilot Chat extension.
+
+### Content Changes
+
+N/A
+
+### Screenshot Updates
+
+- **Minor updates**: 
+
+    - **Updated Screenshots**: Updated the screenshots to reflect the new GitHub Copilot Chat UI.
+
+### Testing Notes
+
+- **Testing Date**: 2026-02-13
+
+### Testing Scope 
+
+- Performed end to end lab testing. Updated the lab guide for better clarity.
+
+---
+</details>
+
+<details>
+  <summary>2026-01-29</summary>
+
+## Release Date: 2026-01-29
+
+### Summary of Changes
+
+Custom script updated to deploy Docker Desktop in the VM, and Ex 6 steps updated accordingly.
+
+### Infrastructure Changes
+
+We have updated the Custom script extension to deploy the Docker desktop application in the VM, as it is now required to perform Ex 6. 
+
+### Content Changes
+
+N/A
+
+### Screenshot Updates
+
+- **Minor updates**: 
+
+    - **Updated Screenshots**: Enhanced the user experience by updating screenshots and improving instructional clarity.
+
+### Testing Notes
+
+- **Testing Date**: 2026-01-28
+
+### Testing Scope 
+
+- Performed end to end lab testing. Updated the lab guide for better clarity.
+
+---
+</details>
+
+
+<details>
+  <summary>2026-01-08</summary>
+
+## Release Date: 2026-01-08
+
+### Summary of Changes
+
+Updated UI screenshots and instructions to improve clarity and accuracy.
+
+### Infrastructure Changes
+
+N/A
+
+### Content Changes
+
+N/A
+
+### Screenshot Updates
+
+- **Minor updates**: 
+
+    - **Updated Screenshots**: Enhanced the user experience by updating screenshots and improving instructional clarity.
+
+### Testing Notes
+
+- **Testing Date**: 2026-01-08
+
+### Testing Scope 
+
+- Performed end to end lab testing. Updated the lab guide for better clarity.
+
+---
+</details>
+
+<details>
+  <summary>2025-12-11</summary>
+
+## Release Date: 2025-12-11
+
+### Summary of Changes
+
+Minor updates, including clearer UI screenshots and refined instructions for improved clarity and accuracy.   
+
+### Infrastructure Changes
+
+N/A
+
+### Content Changes
+
+N/A
+
+### Screenshot Updates
+
+- **Minor updates**: 
+
+    - **Updated UI Screenshots**: Replaced screenshots to match the latest user interface.
+
+### Testing Notes
+
+- **Testing Date**: 2025-12-11
+
+### Testing Scope 
+
+- Performed end to end lab testing, and all validations were successful. Updated the lab guide for better clarity.
+
+---
+</details>
+
+
+
